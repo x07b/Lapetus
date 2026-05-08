@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Lapetus</title>
+    <meta name="description" content="Explore our recent projects and see how we've helped our clients achieve their goals">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="site-header">
+        <div class="header-container">
+            <div class="header-content">
+                <a href="index.html" class="site-logo">
+                    <img src="images/logo.png" alt="Lapetus Logo">
+                    <span>Lapetus</span>
+                </a>
+                
+                <nav class="desktop-nav">
+                    <div class="nav-links">
+                        <a href="index.html">Home</a>
+                        <a href="services.html">Services</a>
+                        <a href="portfolio.html" class="active">Portfolio</a>
+                        <a href="about.html">About</a>
+                        <a href="updates.html">Updates</a>
+                        <a href="testimonials.html">Testimonials</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary ml-4">Book a Meeting</a>
+                </nav>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu">
+            <div class="mobile-nav-links">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="portfolio.html" class="active">Portfolio</a>
+                <a href="about.html">About</a>
+                <a href="updates.html">Updates</a>
+                <a href="testimonials.html">Testimonials</a>
+                <a href="contact.html">Contact</a>
+                <a href="contact.html" class="btn btn-primary">Book a Meeting</a>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Portfolio</h1>
+            <p>Explore our recent projects and see how we've helped our clients achieve their goals</p>
+        </div>
+    </section>
+    
+    <!-- Portfolio Filter -->
+    <section class="portfolio-filter-section">
+        <div class="container">
+            <div class="portfolio-filter">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="graphic-design">Graphic Design</button>
+                <button class="filter-btn" data-filter="media-management">Media Management</button>
+                <button class="filter-btn" data-filter="editing">Editing</button>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Portfolio Gallery -->
+    <section class="portfolio-gallery-section">
+        <div class="container">
+            <div class="portfolio-gallery" id="portfolio-gallery">
+                <!-- Portfolio items will be loaded dynamically via JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to start your project?</h2>
+            <p>Contact us today to discuss your needs and see how we can help bring your vision to life.</p>
+            <a href="contact.html" class="btn btn-primary">Get in Touch</a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <a href="index.html" class="footer-logo">
+                        <img src="images/logo.png" alt="Lapetus Logo">
+                        <span>Lapetus</span>
+                    </a>
+                    <p>Premium media management, editing, and graphic design services. We make it happen.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <div class="links-grid">
+                        <a href="services.html">Services</a>
+                        <a href="portfolio.html">Portfolio</a>
+                        <a href="about.html">About</a>
+                        <a href="updates.html">Updates</a>
+                        <a href="testimonials.html">Testimonials</a>
+                        <a href="contact.html">Contact</a>
+                    </div>
+                </div>
+                
+                <div class="footer-connect">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                    <div class="contact-info">
+                        <p><i class="fas fa-envelope"></i> <a href="mailto:najd.benhmida@gmail.com">najd.benhmida@gmail.com</a></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; <span id="current-year"></span> Lapetus. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="js/main.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            // Portfolio items data
+            const portfolioItems = [
+                {
+                    id: 1,
+                    title: "Brand Identity",
+                    category: "graphic-design",
+                    description: "Complete brand identity for a tech startup",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 2,
+                    title: "Social Media Campaign",
+                    category: "media-management",
+                    description: "Comprehensive social media strategy and content",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 3,
+                    title: "Product Photography",
+                    category: "editing",
+                    description: "Professional product photo editing and retouching",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 4,
+                    title: "Logo Design",
+                    category: "graphic-design",
+                    description: "Minimalist logo design for a luxury brand",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 5,
+                    title: "Content Calendar",
+                    category: "media-management",
+                    description: "Monthly content planning and scheduling",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 6,
+                    title: "Video Editing",
+                    category: "editing",
+                    description: "Short-form video editing for social media",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 7,
+                    title: "Website Design",
+                    category: "graphic-design",
+                    description: "Modern website UI/UX design",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 8,
+                    title: "OnlyFans Management",
+                    category: "media-management",
+                    description: "Complete account management and optimization",
+                    image: "https://via.placeholder.com/400x400"
+                },
+                {
+                    id: 9,
+                    title: "Motion Graphics",
+                    category: "editing",
+                    description: "Custom motion graphics and animations",
+                    image: "https://via.placeholder.com/400x400"
+                }
+            ];
+            
+            // Function to render portfolio items
+            function renderPortfolioItems(items) {
+                const portfolioGallery = document.getElementById('portfolio-gallery');
+                if (!portfolioGallery) return;
+                
+                let html = '';
+                
+                items.forEach((item, index) => {
+                    const categoryLabel = item.category === "graphic-design" ? "Design" : 
+                                         item.category === "media-management" ? "Media" : "Editing";
+                    
+                    html += `
+                        <div class="portfolio-item animate-on-scroll animate-delay-${(index % 5) * 100}" data-category="${item.category}">
+                            <img src="${item.image}" alt="${item.title}">
+                            <div class="portfolio-overlay">
+                                <h3>${item.title}</h3>
+                                <p>${item.description}</p>
+                                <span class="portfolio-category">${categoryLabel}</span>
+                            </div>
+                        </div>
+                    `;
+                });
+                
+                portfolioGallery.innerHTML = html;
+                
+                // Trigger scroll animation check
+                const event = new Event('scroll');
+                window.dispatchEvent(event);
+            }
+            
+            // Initial render
+            renderPortfolioItems(portfolioItems);
+            
+            // Filter functionality
+            const filterButtons = document.querySelectorAll('.filter-btn');
+            
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    const filter = this.getAttribute('data-filter');
+                    
+                    // Filter items
+                    if (filter === 'all') {
+                        renderPortfolioItems(portfolioItems);
+                    } else {
+                        const filteredItems = portfolioItems.filter(item => item.category === filter);
+                        renderPortfolioItems(filteredItems);
+                    }
+                });
+            });
+        });
+    </script>
+    
+    <style>
+        /* Additional styles for portfolio page */
+        .portfolio-filter-section {
+            padding: 2rem 0;
+        }
+        
+        .portfolio-filter {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 1rem;
+            margin-bottom: 2rem;
+        }
+        
+        .filter-btn {
+            padding: 0.5rem 1.5rem;
+            background-color: var(--gray-800);
+            border: none;
+            border-radius: 0.375rem;
+            color: var(--soft-gray);
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        
+        .filter-btn:hover, .filter-btn.active {
+            background-color: var(--crimson);
+            color: white;
+        }
+        
+        .portfolio-gallery-section {
+            padding: 2rem 0 5rem;
+        }
+        
+        .portfolio-gallery {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+        }
+        
+        @media (min-width: 640px) {
+            .portfolio-gallery {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        
+        @media (min-width: 1024px) {
+            .portfolio-gallery {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        
+        .portfolio-category {
+            position: absolute;
+            top: 1rem;
+            right: 1rem;
+            background-color: rgba(220, 20, 60, 0.2);
+            color: var(--crimson);
+            padding: 0.25rem 0.75rem;
+            border-radius: 9999px;
+            font-size: 0.75rem;
+        }
+    </style>
+</body>
+</html>
