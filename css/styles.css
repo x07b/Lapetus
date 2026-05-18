@@ -124,7 +124,7 @@
   }
 
   .site-logo img {
-    width: 4rem;
+    width: 5.5rem;
     height: auto;
     object-fit: contain;
   }
@@ -264,14 +264,14 @@
   }
 
   .hero-logo img {
-    width: 280px;
-    height: 280px;
+    width: 120px;
+    height: 120px;
   }
 
   @media (max-width: 768px) {
     .hero-logo img {
-      width: 200px;
-      height: 200px;
+      width: 120px;
+      height: 120px;
     }
   }
   
@@ -1330,7 +1330,7 @@
   }
 
   .footer-logo img {
-    width: 3.5rem;
+    width: 4.5rem;
     height: auto;
     object-fit: contain;
   }
