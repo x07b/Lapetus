@@ -41,10 +41,10 @@ export default function HomePage() {
         window.particlesJS('particles-js', {
           particles: {
             number: {
-              value: 100,
+              value: 120,
               density: {
                 enable: true,
-                value_area: 1000
+                value_area: 800
               }
             },
             color: {
@@ -54,14 +54,14 @@ export default function HomePage() {
               type: 'circle'
             },
             opacity: {
-              value: 0.15,
+              value: 0.35,
               random: false,
               anim: {
                 enable: false
               }
             },
             size: {
-              value: 2.5,
+              value: 3,
               random: true,
               anim: {
                 enable: false
@@ -71,8 +71,8 @@ export default function HomePage() {
               enable: true,
               distance: 200,
               color: '#dc143c',
-              opacity: 0.15,
-              width: 1
+              opacity: 0.35,
+              width: 1.5
             },
             move: {
               enable: true,
