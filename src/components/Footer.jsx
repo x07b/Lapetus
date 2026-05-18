@@ -11,6 +11,7 @@ export default function Footer() {
           <div className="footer-info">
             <Link to="/" className="footer-logo">
               <img src="https://cdn.builder.io/api/v1/image/assets%2F2f5d317238cc4637b792f179a8d9746b%2F6c44769eecd449cabf66e73880935c8a?format=webp&width=800&height=1200" alt="Lapetus Logo" />
+              <span>Lapetus</span>
             </Link>
             <p>Premium media management, editing, and graphic design services. We make it happen.</p>
           </div>
@@ -18,10 +19,10 @@ export default function Footer() {
           <div className="footer-links">
             <h3>Quick Links</h3>
             <div className="links-grid">
-              <a href="#services">Our Services</a>
-              <a href="#portfolio">Our Work</a>
-              <a href="#about">About</a>
-              <a href="#contact">Contact</a>
+              <Link to="/services">Our Services</Link>
+              <Link to="/portfolio">Our Work</Link>
+              <Link to="/about">About</Link>
+              <Link to="/contact">Contact</Link>
             </div>
           </div>
           
