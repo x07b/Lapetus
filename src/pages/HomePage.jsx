@@ -1,9 +1,36 @@
+import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import { usePortfolio } from '../hooks/usePortfolio'
 
 export default function HomePage() {
   const { items: portfolioItems } = usePortfolio()
+
+  useEffect(() => {
+    const isInViewport = (element) => {
+      const rect = element.getBoundingClientRect()
+      return (
+        rect.top <= (window.innerHeight || document.documentElement.clientHeight) &&
+        rect.bottom >= 0
+      )
+    }
+
+    const handleScrollAnimation = () => {
+      const elements = document.querySelectorAll('.animate-on-scroll')
+      elements.forEach((element) => {
+        if (isInViewport(element)) {
+          element.classList.add('animate-in')
+        }
+      })
+    }
+
+    window.addEventListener('scroll', handleScrollAnimation)
+    handleScrollAnimation()
+
+    return () => {
+      window.removeEventListener('scroll', handleScrollAnimation)
+    }
+  }, [])
 
   return (
     <>
@@ -22,7 +49,7 @@ export default function HomePage() {
               We Make It <span>Happen</span>
             </h1>
             <p className="hero-description">
-              Premium media management, professional editing, and creative graphic design services tailored to elevate your brand's digital presence.
+              Premium media management, professional editing, and creative graphic design. We help brands stand out.
             </p>
             <a href="mailto:najd.benhmida@gmail.com" className="btn btn-primary">
               Book a Meeting <i className="fas fa-arrow-right ml-2"></i>
@@ -88,12 +115,12 @@ export default function HomePage() {
           </div>
           
           <div className="portfolio-grid">
-            {portfolioItems.length > 0 ? (
+            {portfolioItems.length > 0 && (
               portfolioItems.map((item) => (
-                <a 
+                <a
                   key={item.id}
-                  href={item.link} 
-                  target="_blank" 
+                  href={item.link}
+                  target="_blank"
                   rel="noopener noreferrer"
                   className="portfolio-item animate-on-scroll"
                 >
@@ -104,10 +131,6 @@ export default function HomePage() {
                   </div>
                 </a>
               ))
-            ) : (
-              <div style={{ gridColumn: '1/-1', textAlign: 'center', padding: '40px 20px', color: '#a8a8a8' }}>
-                <p>No portfolio items yet. <a href="/admin/portfolio" style={{ color: '#dc143c' }}>Add some now</a></p>
-              </div>
             )}
             {/* Instagram Post Card 1 */}
             <a
@@ -280,7 +303,7 @@ export default function HomePage() {
         <div className="container">
           <h2>Ready to elevate your brand?</h2>
           <p>Let's collaborate to create something extraordinary. Our team is ready to bring your vision to life.</p>
-          <a href="mailto:najd.benhmida@gmail.com" className="btn btn-primary">Get Started Today</a>
+          <a href="mailto:najd.benhmida@gmail.com" className="btn btn-primary">Book a Meeting</a>
         </div>
       </section>
       
