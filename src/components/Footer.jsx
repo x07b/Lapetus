@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 
 export default function Footer() {
@@ -11,7 +11,6 @@ export default function Footer() {
           <div className="footer-info">
             <Link to="/" className="footer-logo">
               <img src="https://cdn.builder.io/api/v1/image/assets%2F2f5d317238cc4637b792f179a8d9746b%2F6c44769eecd449cabf66e73880935c8a?format=webp&width=800&height=1200" alt="Lapetus Logo" />
-              <span>Lapetus</span>
             </Link>
             <p>Premium media management, editing, and graphic design services. We make it happen.</p>
           </div>
