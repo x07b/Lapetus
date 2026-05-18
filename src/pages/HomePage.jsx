@@ -123,9 +123,11 @@ export default function HomePage() {
                   <p className="instagram-card-handle">lapetus</p>
                 </div>
               </div>
-              <div className="instagram-card-image">
-                <i className="fab fa-instagram"></i>
-              </div>
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2F069358bf46744077a7380f69829cde43%2F42ba6d0514974c1da8dfbbdac44ab733?format=webp&width=800&height=1200"
+                alt="Our work with development differently"
+                className="instagram-card-image"
+              />
               <div className="instagram-card-footer">
                 <p className="instagram-card-cta">View on Instagram</p>
               </div>
