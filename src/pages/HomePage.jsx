@@ -166,7 +166,63 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-      
+
+      {/* Process Section */}
+      <section className="process-section" id="process">
+        <div className="container">
+          <div className="section-header animate-on-scroll">
+            <h2>Our Process</h2>
+            <p>A structured approach to delivering exceptional results</p>
+          </div>
+
+          <div className="timeline">
+            {/* Step 1 */}
+            <div className="timeline-item animate-on-scroll">
+              <div className="timeline-marker">
+                <div className="timeline-number">01</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Discovery & Strategy</h3>
+                <p>We begin by understanding your brand, goals, and target audience. Through in-depth consultations, we develop a comprehensive strategy tailored to your unique needs.</p>
+              </div>
+            </div>
+
+            {/* Step 2 */}
+            <div className="timeline-item animate-on-scroll animate-delay-200">
+              <div className="timeline-marker">
+                <div className="timeline-number">02</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Creative Development</h3>
+                <p>Our creative team conceptualizes and designs compelling visuals and content. We iterate based on feedback to ensure your vision comes to life perfectly.</p>
+              </div>
+            </div>
+
+            {/* Step 3 */}
+            <div className="timeline-item animate-on-scroll animate-delay-400">
+              <div className="timeline-marker">
+                <div className="timeline-number">03</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Implementation & Optimization</h3>
+                <p>We execute the plan across all platforms and channels. Our team continuously monitors performance and optimizes for maximum impact and engagement.</p>
+              </div>
+            </div>
+
+            {/* Step 4 */}
+            <div className="timeline-item animate-on-scroll animate-delay-600">
+              <div className="timeline-marker">
+                <div className="timeline-number">04</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Analysis & Refinement</h3>
+                <p>We provide detailed analytics and insights, measuring success against goals. Continuous refinement ensures sustained growth and exceptional results.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials Section */}
       <section className="testimonials-section" id="testimonials">
         <div className="container">

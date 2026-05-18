@@ -18,11 +18,9 @@ export default function Footer() {
           <div className="footer-links">
             <h3>Quick Links</h3>
             <div className="links-grid">
-              <a href="#services">Services</a>
-              <a href="#portfolio">Portfolio</a>
+              <a href="#services">Our Services</a>
+              <a href="#portfolio">Our Work</a>
               <a href="#about">About</a>
-              <a href="#updates">Updates</a>
-              <a href="#testimonials">Testimonials</a>
               <a href="#contact">Contact</a>
             </div>
           </div>
