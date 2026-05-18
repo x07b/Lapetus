@@ -32,6 +32,89 @@ export default function HomePage() {
     }
   }, [])
 
+  useEffect(() => {
+    const script = document.createElement('script')
+    script.src = 'https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js'
+    script.async = true
+    script.onload = () => {
+      if (typeof window.particlesJS !== 'undefined') {
+        window.particlesJS('particles-js', {
+          particles: {
+            number: {
+              value: 100,
+              density: {
+                enable: true,
+                value_area: 1000
+              }
+            },
+            color: {
+              value: '#dc143c'
+            },
+            shape: {
+              type: 'circle'
+            },
+            opacity: {
+              value: 0.15,
+              random: false,
+              anim: {
+                enable: false
+              }
+            },
+            size: {
+              value: 2.5,
+              random: true,
+              anim: {
+                enable: false
+              }
+            },
+            line_linked: {
+              enable: true,
+              distance: 200,
+              color: '#dc143c',
+              opacity: 0.15,
+              width: 1
+            },
+            move: {
+              enable: true,
+              speed: 1.5,
+              direction: 'none',
+              random: false,
+              straight: false,
+              out_mode: 'out',
+              bounce: false,
+              attract: {
+                enable: false
+              }
+            }
+          },
+          interactivity: {
+            detect_on: 'canvas',
+            events: {
+              onhover: {
+                enable: true,
+                mode: 'repulse'
+              }
+            },
+            modes: {
+              repulse: {
+                distance: 150,
+                duration: 0.4
+              }
+            }
+          },
+          retina_detect: true
+        })
+      }
+    }
+    document.body.appendChild(script)
+
+    return () => {
+      if (document.body.contains(script)) {
+        document.body.removeChild(script)
+      }
+    }
+  }, [])
+
   return (
     <>
       <Header />
@@ -308,79 +391,6 @@ export default function HomePage() {
       </section>
       
       <Footer />
-      
-      {/* Add particles script */}
-      <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
-      <script>{`
-        if (typeof particlesJS !== 'undefined') {
-          particlesJS("particles-js", {
-            particles: {
-              number: {
-                value: 100,
-                density: {
-                  enable: true,
-                  value_area: 1000
-                }
-              },
-              color: {
-                value: "#dc143c"
-              },
-              shape: {
-                type: "circle"
-              },
-              opacity: {
-                value: 0.15,
-                random: false,
-                anim: {
-                  enable: false
-                }
-              },
-              size: {
-                value: 2.5,
-                random: true,
-                anim: {
-                  enable: false
-                }
-              },
-              line_linked: {
-                enable: true,
-                distance: 200,
-                color: "#dc143c",
-                opacity: 0.15,
-                width: 1
-              },
-              move: {
-                enable: true,
-                speed: 1.5,
-                direction: "none",
-                random: false,
-                straight: false,
-                out_mode: "out",
-                bounce: false,
-                attract: {
-                  enable: false
-                }
-              }
-            },
-            interactivity: {
-              detect_on: "canvas",
-              events: {
-                onhover: {
-                  enable: true,
-                  mode: "repulse"
-                }
-              },
-              modes: {
-                repulse: {
-                  distance: 150,
-                  duration: 0.4
-                }
-              }
-            },
-            retina_detect: true
-          });
-        }
-      `}</script>
     </>
   )
 }

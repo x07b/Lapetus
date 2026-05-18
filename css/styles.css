@@ -121,19 +121,12 @@
   .site-logo {
     display: flex;
     align-items: center;
-    gap: 0.75rem;
   }
 
   .site-logo img {
-    width: 3rem;
-    height: 3rem;
+    width: 4rem;
+    height: auto;
     object-fit: contain;
-  }
-
-  .site-logo span {
-    font-size: 1.5rem;
-    font-weight: bold;
-    color: white;
   }
   
   .desktop-nav {
@@ -1331,17 +1324,15 @@
     margin-bottom: 1.5rem;
   }
 
-  .footer-logo img {
-    width: 2.5rem;
-    height: 2.5rem;
-    margin-right: 0.75rem;
-    object-fit: contain;
+  .footer-logo {
+    display: flex;
+    align-items: center;
   }
 
-  .footer-logo span {
-    font-size: 1.25rem;
-    font-weight: 700;
-    color: white;
+  .footer-logo img {
+    width: 3.5rem;
+    height: auto;
+    object-fit: contain;
   }
 
   .footer-info p {
