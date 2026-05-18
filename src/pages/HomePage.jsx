@@ -109,7 +109,7 @@ export default function HomePage() {
                 <p>No portfolio items yet. <a href="/admin/portfolio" style={{ color: '#dc143c' }}>Add some now</a></p>
               </div>
             )}
-            {/* Instagram Post Card */}
+            {/* Instagram Post Card 1 */}
             <a
               href="https://www.instagram.com/p/DYckIDNiGak/?utm_source=ig_embed&utm_campaign=loading"
               target="_blank"
@@ -119,6 +119,40 @@ export default function HomePage() {
               <img
                 src="https://cdn.builder.io/api/v1/image/assets%2F069358bf46744077a7380f69829cde43%2F42ba6d0514974c1da8dfbbdac44ab733?format=webp&width=800&height=1200"
                 alt="Our work with development differently"
+                className="instagram-card-image"
+              />
+              <div className="instagram-card-overlay">
+                <i className="fas fa-eye"></i>
+              </div>
+            </a>
+
+            {/* Instagram Post Card 2 */}
+            <a
+              href="https://www.instagram.com/p/DYcuEvhiEzN/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="instagram-post-card"
+            >
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2F069358bf46744077a7380f69829cde43%2F7556df8a6c774b32aec5bb84e5884ed3?format=webp&width=800&height=1200"
+                alt="The Festive Wonder Tree Team"
+                className="instagram-card-image"
+              />
+              <div className="instagram-card-overlay">
+                <i className="fas fa-eye"></i>
+              </div>
+            </a>
+
+            {/* Instagram Post Card 3 */}
+            <a
+              href="https://www.instagram.com/p/DYcqowyCCDc/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="instagram-post-card"
+            >
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2F069358bf46744077a7380f69829cde43%2F7f2d185d56d740afb05f622daaf66763?format=webp&width=800&height=1200"
+                alt="Luxence"
                 className="instagram-card-image"
               />
               <div className="instagram-card-overlay">
