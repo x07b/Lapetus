@@ -124,9 +124,15 @@
   }
 
   .site-logo img {
-    width: 5.5rem;
-    height: auto;
+    height: 40px;
+    width: auto;
     object-fit: contain;
+  }
+
+  @media (min-width: 768px) {
+    .site-logo img {
+      height: 52px;
+    }
   }
   
   .desktop-nav {
@@ -1350,14 +1356,9 @@
     margin-bottom: 1.5rem;
   }
 
-  .footer-logo {
-    display: flex;
-    align-items: center;
-  }
-
   .footer-logo img {
-    width: 4.5rem;
-    height: auto;
+    height: 48px;
+    width: auto;
     object-fit: contain;
   }
 

@@ -12,7 +12,7 @@ export default function Header() {
       <div className="header-container">
         <div className="header-content">
           <Link to="/" className="site-logo" onClick={() => setMobileMenuOpen(false)}>
-            <img src="https://cdn.builder.io/api/v1/image/assets%2F2f5d317238cc4637b792f179a8d9746b%2F6c44769eecd449cabf66e73880935c8a?format=webp&width=800&height=1200" alt="Lapetus Logo" />
+            <img src="https://cdn.builder.io/api/v1/image/assets%2Fd37242cf14ef4ec995fd231b9a570484%2F00c4cabc4a4649d88f3d57813514ad19?format=webp&width=800&height=1200" alt="Lapetus Logo" />
           </Link>
 
           <nav className="desktop-nav">
