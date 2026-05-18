@@ -316,10 +316,10 @@ export default function HomePage() {
           particlesJS("particles-js", {
             particles: {
               number: {
-                value: 80,
+                value: 100,
                 density: {
                   enable: true,
-                  value_area: 800
+                  value_area: 1000
                 }
               },
               color: {
@@ -329,27 +329,37 @@ export default function HomePage() {
                 type: "circle"
               },
               opacity: {
-                value: 0.5
+                value: 0.15,
+                random: false,
+                anim: {
+                  enable: false
+                }
               },
               size: {
-                value: 3,
-                random: true
+                value: 2.5,
+                random: true,
+                anim: {
+                  enable: false
+                }
               },
               line_linked: {
                 enable: true,
-                distance: 150,
+                distance: 200,
                 color: "#dc143c",
-                opacity: 0.4,
+                opacity: 0.15,
                 width: 1
               },
               move: {
                 enable: true,
-                speed: 2,
+                speed: 1.5,
                 direction: "none",
                 random: false,
                 straight: false,
                 out_mode: "out",
-                bounce: false
+                bounce: false,
+                attract: {
+                  enable: false
+                }
               }
             },
             interactivity: {
@@ -362,7 +372,8 @@ export default function HomePage() {
               },
               modes: {
                 repulse: {
-                  distance: 200
+                  distance: 150,
+                  duration: 0.4
                 }
               }
             },
