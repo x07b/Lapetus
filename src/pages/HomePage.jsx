@@ -54,7 +54,7 @@ export default function HomePage() {
               type: 'circle'
             },
             opacity: {
-              value: 0.35,
+              value: 0.25,
               random: false,
               anim: {
                 enable: false
@@ -71,7 +71,7 @@ export default function HomePage() {
               enable: true,
               distance: 200,
               color: '#dc143c',
-              opacity: 0.35,
+              opacity: 0.2,
               width: 1.5
             },
             move: {
@@ -118,11 +118,13 @@ export default function HomePage() {
   return (
     <>
       <Header />
-      
+
+      {/* Page-level particles background */}
+      <div className="page-particles-container" id="particles-js"></div>
+
       {/* Hero Section */}
       <section className="hero-section">
         <div className="hero-bg"></div>
-        <div className="particles-container" id="particles-js"></div>
         <div className="hero-container">
           <div className="hero-content">
             <div className="hero-logo">
