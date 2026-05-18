@@ -1,9 +1,16 @@
+import { useEffect } from 'react'
 import Header from '../components/Header'
 import Footer from '../components/Footer'
 import { usePortfolio } from '../hooks/usePortfolio'
 
 export default function HomePage() {
   const { items: portfolioItems } = usePortfolio()
+
+  useEffect(() => {
+    if (window.instgrm) {
+      window.instgrm.Embed.process()
+    }
+  }, [])
 
   return (
     <>
