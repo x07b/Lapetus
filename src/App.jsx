@@ -7,10 +7,12 @@ import ContactPage from './pages/ContactPage'
 import AdminPortfolio from './pages/AdminPortfolio'
 import AdminLogin from './pages/AdminLogin'
 import ProtectedRoute from './components/ProtectedRoute'
+import BackToTop from './components/BackToTop'
 
 function App() {
   return (
     <BrowserRouter>
+      <BackToTop />
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/services" element={<ServicesPage />} />
