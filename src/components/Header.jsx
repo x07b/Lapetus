@@ -15,11 +15,9 @@ export default function Header() {
           <nav className="desktop-nav">
             <div className="nav-links">
               <Link to="/" className="active">Home</Link>
-              <a href="#services">Services</a>
-              <a href="#portfolio">Portfolio</a>
+              <a href="#services">Our Services</a>
+              <a href="#portfolio">Our Work</a>
               <a href="#about">About</a>
-              <a href="#updates">Updates</a>
-              <a href="#testimonials">Testimonials</a>
               <a href="#contact">Contact</a>
             </div>
             <a href="mailto:najd.benhmida@gmail.com" className="btn btn-primary ml-4">Book a Meeting</a>
@@ -38,11 +36,9 @@ export default function Header() {
         <div className="mobile-menu open">
           <div className="mobile-nav-links">
             <Link to="/" className="active">Home</Link>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
+            <a href="#services">Our Services</a>
+            <a href="#portfolio">Our Work</a>
             <a href="#about">About</a>
-            <a href="#updates">Updates</a>
-            <a href="#testimonials">Testimonials</a>
             <a href="#contact">Contact</a>
             <a href="mailto:najd.benhmida@gmail.com" className="btn btn-primary">Book a Meeting</a>
           </div>

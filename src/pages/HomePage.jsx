@@ -109,14 +109,120 @@ export default function HomePage() {
                 <p>No portfolio items yet. <a href="/admin/portfolio" style={{ color: '#dc143c' }}>Add some now</a></p>
               </div>
             )}
+            {/* Instagram Post Card 1 */}
+            <a
+              href="https://www.instagram.com/p/DYckIDNiGak/?utm_source=ig_embed&utm_campaign=loading"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="instagram-post-card"
+            >
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2F069358bf46744077a7380f69829cde43%2F42ba6d0514974c1da8dfbbdac44ab733?format=webp&width=800&height=1200"
+                alt="Our work with development differently"
+                className="instagram-card-image"
+              />
+              <div className="instagram-card-overlay">
+                <i className="fas fa-eye"></i>
+              </div>
+            </a>
+
+            {/* Instagram Post Card 2 */}
+            <a
+              href="https://www.instagram.com/p/DYcuEvhiEzN/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="instagram-post-card"
+            >
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2F069358bf46744077a7380f69829cde43%2F7556df8a6c774b32aec5bb84e5884ed3?format=webp&width=800&height=1200"
+                alt="The Festive Wonder Tree Team"
+                className="instagram-card-image"
+              />
+              <div className="instagram-card-overlay">
+                <i className="fas fa-eye"></i>
+              </div>
+            </a>
+
+            {/* Instagram Post Card 3 */}
+            <a
+              href="https://www.instagram.com/p/DYcqowyCCDc/?img_index=1"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="instagram-post-card"
+            >
+              <img
+                src="https://cdn.builder.io/api/v1/image/assets%2F069358bf46744077a7380f69829cde43%2F7f2d185d56d740afb05f622daaf66763?format=webp&width=800&height=1200"
+                alt="Luxence"
+                className="instagram-card-image"
+              />
+              <div className="instagram-card-overlay">
+                <i className="fas fa-eye"></i>
+              </div>
+            </a>
           </div>
-          
+
           <div className="section-footer">
             <a href="#portfolio" className="btn btn-outline">View All Projects</a>
           </div>
         </div>
       </section>
-      
+
+      {/* Process Section */}
+      <section className="process-section" id="process">
+        <div className="container">
+          <div className="section-header animate-on-scroll">
+            <h2>Our Process</h2>
+            <p>A structured approach to delivering exceptional results</p>
+          </div>
+
+          <div className="timeline">
+            {/* Step 1 */}
+            <div className="timeline-item animate-on-scroll">
+              <div className="timeline-marker">
+                <div className="timeline-number">01</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Discovery & Strategy</h3>
+                <p>We begin by understanding your brand, goals, and target audience. Through in-depth consultations, we develop a comprehensive strategy tailored to your unique needs.</p>
+              </div>
+            </div>
+
+            {/* Step 2 */}
+            <div className="timeline-item animate-on-scroll animate-delay-200">
+              <div className="timeline-marker">
+                <div className="timeline-number">02</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Creative Development</h3>
+                <p>Our creative team conceptualizes and designs compelling visuals and content. We iterate based on feedback to ensure your vision comes to life perfectly.</p>
+              </div>
+            </div>
+
+            {/* Step 3 */}
+            <div className="timeline-item animate-on-scroll animate-delay-400">
+              <div className="timeline-marker">
+                <div className="timeline-number">03</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Implementation & Optimization</h3>
+                <p>We execute the plan across all platforms and channels. Our team continuously monitors performance and optimizes for maximum impact and engagement.</p>
+              </div>
+            </div>
+
+            {/* Step 4 */}
+            <div className="timeline-item animate-on-scroll animate-delay-600">
+              <div className="timeline-marker">
+                <div className="timeline-number">04</div>
+              </div>
+              <div className="timeline-content">
+                <h3>Analysis & Refinement</h3>
+                <p>We provide detailed analytics and insights, measuring success against goals. Continuous refinement ensures sustained growth and exceptional results.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* Testimonials Section */}
       <section className="testimonials-section" id="testimonials">
         <div className="container">
