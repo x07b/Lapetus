@@ -109,8 +109,61 @@ export default function HomePage() {
                 <p>No portfolio items yet. <a href="/admin/portfolio" style={{ color: '#dc143c' }}>Add some now</a></p>
               </div>
             )}
+            {/* Instagram Embed */}
+            <div className="instagram-embed-wrapper">
+              <blockquote
+                className="instagram-media"
+                data-instgrm-captioned
+                data-instgrm-permalink="https://www.instagram.com/p/DYckIDNiGak/?utm_source=ig_embed&utm_campaign=loading"
+                data-instgrm-version="14"
+              >
+                <div className="instagram-embed-content">
+                  <a
+                    href="https://www.instagram.com/p/DYckIDNiGak/?utm_source=ig_embed&utm_campaign=loading"
+                    className="instagram-embed-link"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <div className="instagram-embed-header">
+                      <div className="instagram-profile-pic"></div>
+                      <div className="instagram-profile-info">
+                        <div className="instagram-profile-name"></div>
+                        <div className="instagram-profile-handle"></div>
+                      </div>
+                    </div>
+                    <div className="instagram-embed-image"></div>
+                    <div className="instagram-embed-footer">
+                      <div className="instagram-footer-icon"></div>
+                    </div>
+                    <div className="instagram-embed-caption">
+                      <div className="instagram-caption-text">View this post on Instagram</div>
+                    </div>
+                    <div className="instagram-embed-stats">
+                      <div className="instagram-stat-item"></div>
+                      <div className="instagram-stat-item"></div>
+                      <div className="instagram-stat-item"></div>
+                    </div>
+                    <div className="instagram-embed-description">
+                      <div className="instagram-desc-line"></div>
+                      <div className="instagram-desc-line"></div>
+                    </div>
+                  </a>
+                  <p className="instagram-post-credit">
+                    <a
+                      href="https://www.instagram.com/p/DYckIDNiGak/?utm_source=ig_embed&utm_campaign=loading"
+                      className="instagram-post-link"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      A post shared by lapetus (@lapetus_production)
+                    </a>
+                  </p>
+                </div>
+              </blockquote>
+              <script async src="//www.instagram.com/embed.js"></script>
+            </div>
           </div>
-          
+
           <div className="section-footer">
             <a href="#portfolio" className="btn btn-outline">View All Projects</a>
           </div>
