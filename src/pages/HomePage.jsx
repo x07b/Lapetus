@@ -1,0 +1,246 @@
+import Header from '../components/Header'
+import Footer from '../components/Footer'
+import { usePortfolio } from '../hooks/usePortfolio'
+
+export default function HomePage() {
+  const { items: portfolioItems } = usePortfolio()
+
+  return (
+    <>
+      <Header />
+      
+      {/* Hero Section */}
+      <section className="hero-section">
+        <div className="hero-bg"></div>
+        <div className="particles-container" id="particles-js"></div>
+        <div className="hero-container">
+          <div className="hero-content">
+            <div className="hero-logo">
+              <img src="https://cdn.builder.io/api/v1/image/assets%2F2f5d317238cc4637b792f179a8d9746b%2F36583dc9d21c4be3b10c00260e8126b5?format=webp&width=800&height=1200" alt="Lapetus Logo Mark" width="120" height="120" />
+            </div>
+            <h1 className="hero-title">
+              We Make It <span>Happen</span>
+            </h1>
+            <p className="hero-description">
+              Premium media management, professional editing, and creative graphic design services tailored to elevate your brand's digital presence.
+            </p>
+            <a href="mailto:najd.benhmida@gmail.com" className="btn btn-primary">
+              Book a Meeting <i className="fas fa-arrow-right ml-2"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      
+      {/* Services Section */}
+      <section className="services-section" id="services">
+        <div className="container">
+          <div className="section-header animate-on-scroll">
+            <h2>Our Services</h2>
+            <p>Comprehensive solutions to help your brand stand out in the digital landscape</p>
+          </div>
+          
+          <div className="services-grid">
+            {/* Graphic Design Card */}
+            <div className="service-card animate-on-scroll">
+              <div className="service-icon">
+                <i className="fas fa-paint-brush"></i>
+              </div>
+              <h3>Graphic Design</h3>
+              <p>Professional logo design, brand identity development, social media graphics, and marketing materials.</p>
+              <a href="#graphic-design" className="service-link">
+                Learn more <i className="fas fa-arrow-right"></i>
+              </a>
+            </div>
+            
+            {/* Media Management Card */}
+            <div className="service-card animate-on-scroll animate-delay-200">
+              <div className="service-icon">
+                <i className="fas fa-th-large"></i>
+              </div>
+              <h3>Media Management</h3>
+              <p>OnlyFans content uploads, scheduling, team operations, Infloww Vault Pro, and account structure.</p>
+              <a href="#media-management" className="service-link">
+                Learn more <i className="fas fa-arrow-right"></i>
+              </a>
+            </div>
+            
+            {/* Editing Card */}
+            <div className="service-card animate-on-scroll animate-delay-400">
+              <div className="service-icon">
+                <i className="fas fa-film"></i>
+              </div>
+              <h3>Editing</h3>
+              <p>Professional photo retouching, video editing, feed cleaning, and motion graphics design.</p>
+              <a href="#editing" className="service-link">
+                Learn more <i className="fas fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      
+      {/* Portfolio Section */}
+      <section className="portfolio-section" id="portfolio">
+        <div className="container">
+          <div className="section-header animate-on-scroll">
+            <h2>Our Work</h2>
+            <p>A glimpse of our recent projects and creative solutions</p>
+          </div>
+          
+          <div className="portfolio-grid">
+            {portfolioItems.length > 0 ? (
+              portfolioItems.map((item) => (
+                <a 
+                  key={item.id}
+                  href={item.link} 
+                  target="_blank" 
+                  rel="noopener noreferrer"
+                  className="portfolio-item animate-on-scroll"
+                >
+                  <img src={item.image} alt={item.title} />
+                  <div className="portfolio-overlay">
+                    <h3>{item.title}</h3>
+                    <p>{item.slogan}</p>
+                  </div>
+                </a>
+              ))
+            ) : (
+              <div style={{ gridColumn: '1/-1', textAlign: 'center', padding: '40px 20px', color: '#a8a8a8' }}>
+                <p>No portfolio items yet. <a href="/admin/portfolio" style={{ color: '#dc143c' }}>Add some now</a></p>
+              </div>
+            )}
+          </div>
+          
+          <div className="section-footer">
+            <a href="#portfolio" className="btn btn-outline">View All Projects</a>
+          </div>
+        </div>
+      </section>
+      
+      {/* Testimonials Section */}
+      <section className="testimonials-section" id="testimonials">
+        <div className="container">
+          <div className="section-header animate-on-scroll">
+            <h2>Client Testimonials</h2>
+            <p>What our clients say about working with us</p>
+          </div>
+          
+          <div className="testimonials-grid">
+            {/* Testimonial 1 */}
+            <div className="testimonial-card animate-on-scroll">
+              <div className="testimonial-rating">
+                {[...Array(5)].map((_, i) => <i key={i} className="fas fa-star"></i>)}
+              </div>
+              <p className="testimonial-text">"Lapetus delivered exceptional results for our brand. Their attention to detail and creative approach exceeded our expectations."</p>
+              <div className="testimonial-author">
+                <p className="author-name">John Smith</p>
+                <p className="author-company">ABC Corp</p>
+              </div>
+            </div>
+            
+            {/* Testimonial 2 */}
+            <div className="testimonial-card animate-on-scroll animate-delay-200">
+              <div className="testimonial-rating">
+                {[...Array(5)].map((_, i) => <i key={i} className="fas fa-star"></i>)}
+              </div>
+              <p className="testimonial-text">"Working with Lapetus was a game-changer for our social media presence. Their team is professional, responsive, and incredibly talented."</p>
+              <div className="testimonial-author">
+                <p className="author-name">Jane Doe</p>
+                <p className="author-company">XYZ Inc</p>
+              </div>
+            </div>
+            
+            {/* Testimonial 3 */}
+            <div className="testimonial-card animate-on-scroll animate-delay-400">
+              <div className="testimonial-rating">
+                {[...Array(5)].map((_, i) => <i key={i} className="fas fa-star"></i>)}
+              </div>
+              <p className="testimonial-text">"The quality of work provided by Lapetus is outstanding. They truly understand our brand and consistently deliver high-quality content."</p>
+              <div className="testimonial-author">
+                <p className="author-name">Michael Johnson</p>
+                <p className="author-company">123 Studios</p>
+              </div>
+            </div>
+          </div>
+          
+          <div className="section-footer">
+            <a href="#testimonials" className="btn btn-outline">Read More Testimonials</a>
+          </div>
+        </div>
+      </section>
+      
+      {/* CTA Section */}
+      <section className="cta-section">
+        <div className="container">
+          <h2>Ready to elevate your brand?</h2>
+          <p>Let's collaborate to create something extraordinary. Our team is ready to bring your vision to life.</p>
+          <a href="mailto:najd.benhmida@gmail.com" className="btn btn-primary">Get Started Today</a>
+        </div>
+      </section>
+      
+      <Footer />
+      
+      {/* Add particles script */}
+      <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+      <script>{`
+        if (typeof particlesJS !== 'undefined') {
+          particlesJS("particles-js", {
+            particles: {
+              number: {
+                value: 80,
+                density: {
+                  enable: true,
+                  value_area: 800
+                }
+              },
+              color: {
+                value: "#dc143c"
+              },
+              shape: {
+                type: "circle"
+              },
+              opacity: {
+                value: 0.5
+              },
+              size: {
+                value: 3,
+                random: true
+              },
+              line_linked: {
+                enable: true,
+                distance: 150,
+                color: "#dc143c",
+                opacity: 0.4,
+                width: 1
+              },
+              move: {
+                enable: true,
+                speed: 2,
+                direction: "none",
+                random: false,
+                straight: false,
+                out_mode: "out",
+                bounce: false
+              }
+            },
+            interactivity: {
+              detect_on: "canvas",
+              events: {
+                onhover: {
+                  enable: true,
+                  mode: "repulse"
+                }
+              },
+              modes: {
+                repulse: {
+                  distance: 200
+                }
+              }
+            },
+            retina_detect: true
+          });
+        }
+      `}</script>
+    </>
+  )
+}
