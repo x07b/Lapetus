@@ -54,7 +54,7 @@ export default function HomePage() {
               type: 'circle'
             },
             opacity: {
-              value: 0.15,
+              value: 0.5,
               random: false,
               anim: {
                 enable: false
@@ -71,7 +71,7 @@ export default function HomePage() {
               enable: true,
               distance: 200,
               color: '#dc143c',
-              opacity: 0.12,
+              opacity: 0.5,
               width: 1.5
             },
             move: {
